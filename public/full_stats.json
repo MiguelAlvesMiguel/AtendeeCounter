@@ -1,0 +1,655 @@
+{
+  "total_attendees": 100137,
+  "total_countries": 129,
+  "total_staff": 800,
+  "countries": [
+    {
+      "country": "Portugal",
+      "count": 15000
+    },
+    {
+      "country": "United States",
+      "count": 8500
+    },
+    {
+      "country": "United Kingdom",
+      "count": 7200
+    },
+    {
+      "country": "Germany",
+      "count": 4800
+    },
+    {
+      "country": "France",
+      "count": 4200
+    },
+    {
+      "country": "Spain",
+      "count": 3800
+    },
+    {
+      "country": "Brazil",
+      "count": 3500
+    },
+    {
+      "country": "Netherlands",
+      "count": 3200
+    },
+    {
+      "country": "Ireland",
+      "count": 2900
+    },
+    {
+      "country": "Italy",
+      "count": 2800
+    },
+    {
+      "country": "Canada",
+      "count": 2600
+    },
+    {
+      "country": "Sweden",
+      "count": 2400
+    },
+    {
+      "country": "Switzerland",
+      "count": 2200
+    },
+    {
+      "country": "Belgium",
+      "count": 2000
+    },
+    {
+      "country": "Poland",
+      "count": 1800
+    },
+    {
+      "country": "Austria",
+      "count": 1600
+    },
+    {
+      "country": "Denmark",
+      "count": 1400
+    },
+    {
+      "country": "Finland",
+      "count": 1200
+    },
+    {
+      "country": "Norway",
+      "count": 1100
+    },
+    {
+      "country": "India",
+      "count": 1000
+    },
+    {
+      "country": "Israel",
+      "count": 900
+    },
+    {
+      "country": "Singapore",
+      "count": 850
+    },
+    {
+      "country": "Australia",
+      "count": 800
+    },
+    {
+      "country": "Japan",
+      "count": 750
+    },
+    {
+      "country": "South Korea",
+      "count": 700
+    },
+    {
+      "country": "United Arab Emirates",
+      "count": 650
+    },
+    {
+      "country": "China",
+      "count": 600
+    },
+    {
+      "country": "Russia",
+      "count": 550
+    },
+    {
+      "country": "Mexico",
+      "count": 500
+    },
+    {
+      "country": "Argentina",
+      "count": 480
+    },
+    {
+      "country": "Turkey",
+      "count": 450
+    },
+    {
+      "country": "South Africa",
+      "count": 420
+    },
+    {
+      "country": "Romania",
+      "count": 400
+    },
+    {
+      "country": "Czech Republic",
+      "count": 380
+    },
+    {
+      "country": "Greece",
+      "count": 360
+    },
+    {
+      "country": "Azerbaijan",
+      "count": 350
+    },
+    {
+      "country": "Hungary",
+      "count": 349
+    },
+    {
+      "country": "Guatemala",
+      "count": 349
+    },
+    {
+      "country": "Georgia",
+      "count": 338
+    },
+    {
+      "country": "Croatia",
+      "count": 337
+    },
+    {
+      "country": "Puerto Rico",
+      "count": 337
+    },
+    {
+      "country": "Montenegro",
+      "count": 334
+    },
+    {
+      "country": "Bangladesh",
+      "count": 332
+    },
+    {
+      "country": "Algeria",
+      "count": 324
+    },
+    {
+      "country": "Zimbabwe",
+      "count": 320
+    },
+    {
+      "country": "Kuwait",
+      "count": 317
+    },
+    {
+      "country": "Costa Rica",
+      "count": 312
+    },
+    {
+      "country": "Brunei",
+      "count": 308
+    },
+    {
+      "country": "Botswana",
+      "count": 305
+    },
+    {
+      "country": "Taiwan",
+      "count": 297
+    },
+    {
+      "country": "Slovenia",
+      "count": 290
+    },
+    {
+      "country": "Lebanon",
+      "count": 286
+    },
+    {
+      "country": "Belarus",
+      "count": 281
+    },
+    {
+      "country": "Senegal",
+      "count": 280
+    },
+    {
+      "country": "Qatar",
+      "count": 279
+    },
+    {
+      "country": "Cameroon",
+      "count": 266
+    },
+    {
+      "country": "Armenia",
+      "count": 265
+    },
+    {
+      "country": "Maldives",
+      "count": 260
+    },
+    {
+      "country": "Panama",
+      "count": 259
+    },
+    {
+      "country": "Peru",
+      "count": 255
+    },
+    {
+      "country": "Philippines",
+      "count": 254
+    },
+    {
+      "country": "Bolivia",
+      "count": 254
+    },
+    {
+      "country": "Laos",
+      "count": 252
+    },
+    {
+      "country": "Ghana",
+      "count": 251
+    },
+    {
+      "country": "Bahrain",
+      "count": 250
+    },
+    {
+      "country": "Mozambique",
+      "count": 249
+    },
+    {
+      "country": "Bosnia and Herzegovina",
+      "count": 244
+    },
+    {
+      "country": "Nicaragua",
+      "count": 241
+    },
+    {
+      "country": "El Salvador",
+      "count": 239
+    },
+    {
+      "country": "North Macedonia",
+      "count": 235
+    },
+    {
+      "country": "Barbados",
+      "count": 231
+    },
+    {
+      "country": "Venezuela",
+      "count": 226
+    },
+    {
+      "country": "Macau",
+      "count": 225
+    },
+    {
+      "country": "Jordan",
+      "count": 214
+    },
+    {
+      "country": "Chile",
+      "count": 210
+    },
+    {
+      "country": "Egypt",
+      "count": 210
+    },
+    {
+      "country": "New Zealand",
+      "count": 202
+    },
+    {
+      "country": "Namibia",
+      "count": 198
+    },
+    {
+      "country": "Malta",
+      "count": 193
+    },
+    {
+      "country": "Indonesia",
+      "count": 185
+    },
+    {
+      "country": "Vietnam",
+      "count": 185
+    },
+    {
+      "country": "Tunisia",
+      "count": 183
+    },
+    {
+      "country": "Oman",
+      "count": 177
+    },
+    {
+      "country": "Slovakia",
+      "count": 176
+    },
+    {
+      "country": "Serbia",
+      "count": 171
+    },
+    {
+      "country": "Moldova",
+      "count": 168
+    },
+    {
+      "country": "Dominican Republic",
+      "count": 168
+    },
+    {
+      "country": "Morocco",
+      "count": 167
+    },
+    {
+      "country": "Ivory Coast",
+      "count": 163
+    },
+    {
+      "country": "Lithuania",
+      "count": 161
+    },
+    {
+      "country": "Colombia",
+      "count": 160
+    },
+    {
+      "country": "Kenya",
+      "count": 160
+    },
+    {
+      "country": "Kazakhstan",
+      "count": 159
+    },
+    {
+      "country": "Jamaica",
+      "count": 158
+    },
+    {
+      "country": "Uganda",
+      "count": 156
+    },
+    {
+      "country": "Latvia",
+      "count": 153
+    },
+    {
+      "country": "Ukraine",
+      "count": 152
+    },
+    {
+      "country": "Uruguay",
+      "count": 147
+    },
+    {
+      "country": "Nepal",
+      "count": 145
+    },
+    {
+      "country": "Saudi Arabia",
+      "count": 143
+    },
+    {
+      "country": "Zambia",
+      "count": 139
+    },
+    {
+      "country": "Luxembourg",
+      "count": 136
+    },
+    {
+      "country": "Sudan",
+      "count": 129
+    },
+    {
+      "country": "Rwanda",
+      "count": 129
+    },
+    {
+      "country": "Sri Lanka",
+      "count": 129
+    },
+    {
+      "country": "Ecuador",
+      "count": 129
+    },
+    {
+      "country": "Honduras",
+      "count": 127
+    },
+    {
+      "country": "Iceland",
+      "count": 124
+    },
+    {
+      "country": "Uzbekistan",
+      "count": 121
+    },
+    {
+      "country": "Cambodia",
+      "count": 119
+    },
+    {
+      "country": "Thailand",
+      "count": 111
+    },
+    {
+      "country": "Albania",
+      "count": 109
+    },
+    {
+      "country": "Cuba",
+      "count": 107
+    },
+    {
+      "country": "Bahamas",
+      "count": 105
+    },
+    {
+      "country": "Libya",
+      "count": 98
+    },
+    {
+      "country": "Hong Kong",
+      "count": 91
+    },
+    {
+      "country": "Myanmar",
+      "count": 83
+    },
+    {
+      "country": "Tanzania",
+      "count": 72
+    },
+    {
+      "country": "Angola",
+      "count": 71
+    },
+    {
+      "country": "Estonia",
+      "count": 70
+    },
+    {
+      "country": "Mongolia",
+      "count": 66
+    },
+    {
+      "country": "Bulgaria",
+      "count": 63
+    },
+    {
+      "country": "Malaysia",
+      "count": 61
+    },
+    {
+      "country": "Cyprus",
+      "count": 55
+    },
+    {
+      "country": "Nigeria",
+      "count": 54
+    },
+    {
+      "country": "Ethiopia",
+      "count": 52
+    },
+    {
+      "country": "Paraguay",
+      "count": 51
+    },
+    {
+      "country": "Trinidad and Tobago",
+      "count": 51
+    },
+    {
+      "country": "Pakistan",
+      "count": 50
+    }
+  ],
+  "job_roles": [
+    {
+      "role": "CEO / Founder",
+      "count": 12000
+    },
+    {
+      "role": "CTO / VP Engineering",
+      "count": 8500
+    },
+    {
+      "role": "Software Engineer",
+      "count": 9000
+    },
+    {
+      "role": "Product Manager",
+      "count": 7500
+    },
+    {
+      "role": "Marketing Manager",
+      "count": 6000
+    },
+    {
+      "role": "Sales / Business Development",
+      "count": 5500
+    },
+    {
+      "role": "Designer (UI/UX)",
+      "count": 4000
+    },
+    {
+      "role": "Data Scientist",
+      "count": 3500
+    },
+    {
+      "role": "Investor / VC",
+      "count": 3000
+    },
+    {
+      "role": "Consultant",
+      "count": 2500
+    },
+    {
+      "role": "Operations Manager",
+      "count": 2000
+    },
+    {
+      "role": "HR / Recruitment",
+      "count": 1500
+    },
+    {
+      "role": "Student",
+      "count": 2000
+    },
+    {
+      "role": "Journalist / Media",
+      "count": 1000
+    },
+    {
+      "role": "WebSummit Staff",
+      "count": 800
+    },
+    {
+      "role": "Other",
+      "count": 2200
+    }
+  ],
+  "industries": [
+    {
+      "industry": "Technology / Software",
+      "count": 18000
+    },
+    {
+      "industry": "Fintech",
+      "count": 8500
+    },
+    {
+      "industry": "E-commerce",
+      "count": 7000
+    },
+    {
+      "industry": "Marketing / Advertising",
+      "count": 6500
+    },
+    {
+      "industry": "Healthcare / Medtech",
+      "count": 5500
+    },
+    {
+      "industry": "AI / Machine Learning",
+      "count": 5000
+    },
+    {
+      "industry": "Blockchain / Crypto",
+      "count": 4000
+    },
+    {
+      "industry": "SaaS",
+      "count": 6000
+    },
+    {
+      "industry": "Mobile Apps",
+      "count": 3500
+    },
+    {
+      "industry": "Gaming",
+      "count": 2500
+    },
+    {
+      "industry": "Education / Edtech",
+      "count": 3000
+    },
+    {
+      "industry": "Travel / Hospitality",
+      "count": 2000
+    },
+    {
+      "industry": "Real Estate / Proptech",
+      "count": 1500
+    },
+    {
+      "industry": "Energy / Cleantech",
+      "count": 1500
+    },
+    {
+      "industry": "Media / Entertainment",
+      "count": 2000
+    },
+    {
+      "industry": "Other",
+      "count": 3500
+    }
+  ]
+}
